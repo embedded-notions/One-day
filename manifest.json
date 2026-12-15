@@ -1,0 +1,10 @@
+n```json
+{
+"name": "ONE DAY",
+"short_name": "ONE DAY",
+"start_url": "./index.html",
+"scope": "./",
+"display": "standalone",
+"background_color": "#2b1810",
+"theme_color": "#2b1810"
+}
