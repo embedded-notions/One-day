@@ -1,24 +1,25 @@
+n```json
 {
-  "id": "/One-day/",
-  "name": "ONE DAY",
-  "short_name": "ONE DAY",
-  "start_url": "https://github.io",
-  "scope": "https://github.io",
-  "display": "standalone",
-  "background_color": "#2b1810",
-  "theme_color": "#2b1810",
-  "icons": [
-    {
-      "src": "https://github.io",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "https://github.io",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    }
-  ]
+"id": "/One-day/",
+"name": "ONE DAY",
+"short_name": "ONE DAY",
+"start_url": "https://embedded-notions.github.io/One-day/",
+"scope": "https://embedded-notions.github.io/One-day/",
+"display": "standalone",
+"background_color": "#2b1810",
+"theme_color": "#2b1810",
+"icons": [
+{
+"src": "github.io",
+"sizes": "192x192",
+"type": "image/png",
+"purpose": "any"
+},
+{
+"src": "github.io",
+"sizes": "512x512",
+"type": "image/png",
+"purpose": "any"
+}
+]
 }
