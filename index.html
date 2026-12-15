@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#2b1810" />
+  <meta name="theme-color" content="#a66e46" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -16,9 +16,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Special+Elite&display=swap" rel="stylesheet">
   <style>
-    /* Yellow Legal Notepad on Rich Leather Desk Theme */
+    /* Yellow Legal Notepad on Warm Woodgrain Desk Theme */
     :root {
-      --bg-desk: #2c1a12;
+      --bg-desk: #b87c52;
       --header-text: #f6ebd4;
       --header-subtext: #d4c3a3;
       --pill-bg: rgba(253, 244, 189, 0.92);
@@ -36,7 +36,7 @@
       --paper-base: #f4ead5;
       --paper-ink: #2c241b;
       --paper-ink-faded: #685947;
-      --shadow-card: 0 16px 34px rgba(12, 6, 3, 0.55);
+      --shadow-card: 0 16px 34px rgba(32, 16, 6, 0.36);
     }
 
     * {
@@ -47,14 +47,16 @@
 
     body {
       font-family: 'Courier Prime', 'Courier New', monospace;
-      /* Rich Textured Leather Desk Surface */
-      background-color: #2b1810;
+      /* Warm Vertical Woodgrain Desk Surface */
+      background-color: #b87c52;
       background-image:
-        radial-gradient(ellipse at 25% 18%, rgba(112, 64, 38, 0.36) 0%, transparent 55%),
-        radial-gradient(ellipse at 78% 82%, rgba(20, 10, 5, 0.65) 0%, transparent 60%),
-        repeating-radial-gradient(circle at 0 0, rgba(255, 224, 192, 0.03) 0, rgba(255, 224, 192, 0.03) 1px, transparent 1px, transparent 4px),
-        repeating-linear-gradient(45deg, rgba(18, 9, 5, 0.22) 0px, rgba(18, 9, 5, 0.22) 2px, transparent 2px, transparent 6px),
-        repeating-linear-gradient(-45deg, rgba(84, 46, 26, 0.16) 0px, rgba(84, 46, 26, 0.16) 2px, transparent 2px, transparent 6px);
+        url('./wood-bg.jpg'),
+        linear-gradient(180deg, rgba(58, 30, 14, 0.14) 0%, rgba(42, 20, 8, 0.22) 100%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='600' viewBox='0 0 320 600'%3E%3Cdefs%3E%3ClinearGradient id='plank1' x1='0' y1='0' x2='1' y2='0'%3E%3Cstop offset='0%25' stop-color='%23c4895e'/%3E%3Cstop offset='35%25' stop-color='%23b5794e'/%3E%3Cstop offset='70%25' stop-color='%23c88d62'/%3E%3Cstop offset='100%25' stop-color='%23a96d43'/%3E%3C/linearGradient%3E%3ClinearGradient id='plank2' x1='0' y1='0' x2='1' y2='0'%3E%3Cstop offset='0%25' stop-color='%23b2754b'/%3E%3Cstop offset='50%25' stop-color='%23c68a5f'/%3E%3Cstop offset='100%25' stop-color='%23ab6f45'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='0' y='0' width='110' height='600' fill='url(%23plank1)'/%3E%3Crect x='110' y='0' width='132' height='600' fill='url(%23plank2)'/%3E%3Crect x='242' y='0' width='78' height='600' fill='url(%23plank1)'/%3E%3Cg fill='none' stroke='%238c512b' stroke-opacity='0.34'%3E%3Cpath d='M12 0 C18 150, 6 300, 14 450 C19 520, 11 560, 12 600' stroke-width='1.6'/%3E%3Cpath d='M28 0 C22 180, 36 340, 25 500 C21 550, 29 580, 28 600' stroke-width='2.2'/%3E%3Cpath d='M48 0 C56 140, 40 310, 52 470 C57 535, 46 570, 48 600' stroke-width='1.4'/%3E%3Cpath d='M68 0 C60 120, 82 260, 66 410 C58 490, 72 550, 68 600' stroke-width='2.6'/%3E%3Cpath d='M86 0 C93 170, 78 330, 88 480 C92 540, 84 575, 86 600' stroke-width='1.5'/%3E%3Cpath d='M126 0 C134 160, 118 320, 128 480 C133 540, 124 570, 126 600' stroke-width='2.1'/%3E%3Cpath d='M148 0 C138 140, 162 290, 146 440 C138 515, 152 560, 148 600' stroke-width='1.7'/%3E%3Cpath d='M172 0 C184 150, 160 310, 175 460 C182 530, 169 570, 172 600' stroke-width='2.8'/%3E%3Cpath d='M196 0 C188 180, 206 340, 194 500 C189 550, 198 580, 196 600' stroke-width='1.5'/%3E%3Cpath d='M218 0 C226 130, 210 290, 220 450 C225 525, 216 565, 218 600' stroke-width='2.0'/%3E%3Cpath d='M258 0 C266 170, 250 330, 260 490 C264 545, 256 575, 258 600' stroke-width='1.9'/%3E%3Cpath d='M282 0 C274 150, 294 300, 280 460 C273 530, 285 570, 282 600' stroke-width='2.4'/%3E%3Cpath d='M304 0 C310 160, 296 320, 305 480 C309 540, 302 575, 304 600' stroke-width='1.4'/%3E%3C/g%3E%3Cg fill='none' stroke='%23dda67b' stroke-opacity='0.28'%3E%3Cpath d='M20 0 C26 160, 14 320, 22 480 C25 540, 19 575, 20 600' stroke-width='1.4'/%3E%3Cpath d='M76 0 C68 130, 88 270, 74 420 C66 500, 80 555, 76 600' stroke-width='1.8'/%3E%3Cpath d='M158 0 C148 150, 170 300, 156 450 C149 520, 161 565, 158 600' stroke-width='1.6'/%3E%3Cpath d='M206 0 C214 140, 198 300, 208 460 C212 530, 204 570, 206 600' stroke-width='1.5'/%3E%3Cpath d='M270 0 C262 160, 280 310, 268 470 C262 535, 272 570, 270 600' stroke-width='1.7'/%3E%3C/g%3E%3Cline x1='110' y1='0' x2='110' y2='600' stroke='%238a4f29' stroke-opacity='0.45' stroke-width='1.2'/%3E%3Cline x1='242' y1='0' x2='242' y2='600' stroke='%238a4f29' stroke-opacity='0.45' stroke-width='1.2'/%3E%3C/svg%3E");
+      background-size: cover, 100% 100%, 360px 680px;
+      background-position: center center, center center, top left;
+      background-repeat: no-repeat, no-repeat, repeat;
+      background-attachment: fixed, fixed, scroll;
       color: var(--text-main);
       min-height: 100vh;
       line-height: 1.5;
@@ -103,8 +105,8 @@
       font-size: 1.8rem;
       letter-spacing: 0.06em;
       font-weight: 400;
-      color: #f8eed9;
-      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.55);
+      color: #fdf6e7;
+      text-shadow: 0 2px 6px rgba(34, 15, 5, 0.78), 0 1px 2px rgba(0, 0, 0, 0.65);
     }
 
     .header-status {
@@ -119,7 +121,7 @@
       background-color: #f4ead5;
       background-image: linear-gradient(180deg, rgba(255, 250, 240, 0.45), rgba(214, 190, 148, 0.25));
       border: 1.5px dashed rgba(44, 36, 27, 0.55);
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35), inset 0 0 12px rgba(156, 121, 72, 0.18);
+      box-shadow: 0 4px 12px rgba(34, 15, 5, 0.35), inset 0 0 12px rgba(156, 121, 72, 0.18);
       padding: 0.42rem 0.9rem;
       border-radius: 8px;
       font-size: 0.82rem;
@@ -143,14 +145,14 @@
       display: inline-flex;
       align-items: center;
       gap: 0.45rem;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.32);
+      box-shadow: 0 4px 12px rgba(34, 15, 5, 0.32);
     }
 
     .live-pill.active-timer {
       background: var(--accent-primary);
       border-color: #c89d66;
       color: #fdf2a7;
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+      box-shadow: 0 4px 14px rgba(34, 15, 5, 0.45);
     }
 
     .timer-vector-icon {
@@ -184,7 +186,7 @@
       padding: 0.3rem;
       border-radius: 12px;
       border: 1.5px solid var(--pill-border);
-      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+      box-shadow: 0 6px 16px rgba(34, 15, 5, 0.35);
     }
 
     .mobile-tab-btn {
@@ -280,7 +282,7 @@
       border: 1px solid #6e422b;
       border-bottom: none;
       border-radius: 10px 14px 0 0;
-      box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.28);
+      box-shadow: 0 -4px 10px rgba(34, 15, 5, 0.28);
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -828,7 +830,7 @@
       border: 1px solid #6e422b;
       border-bottom: 2px solid #c89d66;
       border-radius: 10px 14px 4px 4px;
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35);
+      box-shadow: 0 4px 10px rgba(34, 15, 5, 0.35);
       display: inline-flex;
       align-items: center;
     }
@@ -852,8 +854,8 @@
       width: 21px;
       height: 21px;
       border-radius: 50%;
-      border: 2px solid rgba(253, 242, 167, 0.45);
-      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.4);
+      border: 2px solid rgba(253, 242, 167, 0.55);
+      box-shadow: 0 3px 8px rgba(34, 15, 5, 0.4);
       cursor: pointer;
       transition: transform 0.15s ease, border-color 0.15s ease;
     }
@@ -876,7 +878,7 @@
       padding: 1.85rem 1.4rem 2rem;
       position: relative;
       box-shadow:
-        0 20px 42px rgba(0, 0, 0, 0.5),
+        0 20px 42px rgba(34, 15, 5, 0.42),
         inset 0 0 34px rgba(156, 121, 72, 0.22);
       margin-top: 8px;
       margin-bottom: 8px;
@@ -1133,7 +1135,7 @@
       100% { transform: scale(1); }
     }
 
-    /* Floating Bottom-Right Print Icon Button */
+    /* Floating Bottom-Right Print Icon Button (Shown on Receipts Page Only) */
     .fab-print-btn {
       position: fixed;
       bottom: 1.5rem;
@@ -1149,9 +1151,19 @@
       align-items: center;
       justify-content: center;
       cursor: pointer;
-      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.5);
+      box-shadow: 0 10px 24px rgba(34, 15, 5, 0.45);
       z-index: 950;
       transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .fab-print-btn.fab-hidden {
+      display: none;
+    }
+
+    @media (min-width: 769px) {
+      .fab-print-btn.fab-hidden {
+        display: flex;
+      }
     }
 
     .fab-print-btn:hover {
@@ -1349,7 +1361,7 @@
         <div class="rec-barcode">
           <div class="barcode-strip" aria-hidden="true"></div>
           <p class="rec-quote">
-            "Nurturing aspirations to build, aspire and soar, one day at a time!"
+            "It's the possibility of having a dream come true that makes life interesting..!"
           </p>
         </div>
       </article>
@@ -1385,8 +1397,8 @@
 
   </main>
 
-  <!-- Floating Print Icon Button at Bottom Right Corner -->
-  <button type="button" class="fab-print-btn" id="downloadReceiptBtn" title="Print / Download Vintage Receipt" aria-label="Print Vintage Receipt">
+  <!-- Floating Print Icon Button at Bottom Right Corner (Receipts Page Only) -->
+  <button type="button" class="fab-print-btn fab-hidden" id="downloadReceiptBtn" title="Print / Download Vintage Receipt" aria-label="Print Vintage Receipt">
     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
       <polyline points="6 9 6 2 18 2 18 9"/>
       <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
@@ -1975,7 +1987,7 @@
           ? 40
           : wrappedItems.reduce((sum, item) => sum + (item.lines.length * 18) + 22, 0);
 
-        const totalHeight = 455 + itemsBlockHeight;
+        const totalHeight = 472 + itemsBlockHeight;
         const canvas = document.createElement('canvas');
         canvas.width = width * scale;
         canvas.height = totalHeight * scale;
@@ -1989,8 +2001,13 @@
         };
         const palette = paperPalettes[currentPaper] || paperPalettes['paper-parchment'];
 
-        ctx.fillStyle = '#2b1810';
+        // Warm Woodgrain Desk Backdrop on Exported PNG
+        ctx.fillStyle = '#b87c52';
         ctx.fillRect(0, 0, width, totalHeight);
+        for (let wx = 0; wx < width; wx += 14) {
+          ctx.fillStyle = (wx % 28 === 0) ? 'rgba(138, 80, 42, 0.16)' : 'rgba(222, 168, 126, 0.12)';
+          ctx.fillRect(wx, 0, 4, totalHeight);
+        }
 
         const padX = 20;
         const padY = 20;
@@ -2014,7 +2031,7 @@
         }
         ctx.closePath();
         ctx.fillStyle = palette.bg;
-        ctx.shadowColor = 'rgba(0, 0, 0, 0.45)';
+        ctx.shadowColor = 'rgba(34, 15, 5, 0.42)';
         ctx.shadowBlur = 16;
         ctx.shadowOffsetY = 6;
         ctx.fill();
@@ -2178,9 +2195,9 @@
         ctx.textAlign = 'center';
         ctx.fillStyle = ink;
         ctx.font = 'italic 12px "Courier New", Courier, monospace';
-        ctx.fillText('"Nurturing aspirations to build, aspire', width / 2, y);
+        ctx.fillText('"It\'s the possibility of having a dream', width / 2, y);
         y += 16;
-        ctx.fillText('and soar, one day at a time!"', width / 2, y);
+        ctx.fillText('come true that makes life interesting..!"', width / 2, y);
 
         ctx.restore();
 
@@ -2264,6 +2281,7 @@
           dashSections.forEach(sec => {
             sec.classList.toggle('mobile-hide', sec.id !== targetId);
           });
+          downloadReceiptBtn.classList.toggle('fab-hidden', targetId !== 'sec-receipt');
         });
       });
 
